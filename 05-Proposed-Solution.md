@@ -1,6 +1,8 @@
 ### ✅ Selected Design: Quadcopter — Electric Drone Platform
  
-*📷 [Image Placeholder: Final Drone Design / CAD / Photo]*
+
+### ✏️ Initial Hand Sketches
+<img src="https://raw.githubusercontent.com/SuyashD2002/Autonomous-Delivery-Drone-/main/Hand_Sketch_Designs.png" width="500" height="500">
  
 ### 💡 Why This Configuration?
  
