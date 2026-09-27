@@ -45,7 +45,7 @@
  
 **System Overview:** Hexacopter-style drone carries payload beneath, flies autonomously to drop points.
 
-<img src="https://raw.githubusercontent.com/SuyashD2002/Autonomous-Delivery-Drone-/main/amazon.png" width="300" height="300">
+<img src="https://github.com/SuyashD2002/Autonomous-Delivery-Drone-/blob/main/Amazon%20Prime.png" width="300" height="300">
  
 **⚠ Cons:**
 - High power demand — 6+ motors for heavy lift
