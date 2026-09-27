@@ -1,5 +1,3 @@
-
- 
 > 📦 Most items delivered are under 5–10 kg · Typical categories: groceries, meals, pharmaceuticals, small electronics, documents
  
 ### Delivery Type Comparison
