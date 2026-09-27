@@ -9,14 +9,15 @@ M.Eng. Mechatronics &amp; Cyber-Physical Systems · Deggendorf Institute of Tech
 
 # | Section | Description
 -- | -- | --
-01 * | Problem Statement | Urban last-mile delivery challenges
-02 * | Stakeholder Analysis | End users, platforms & regulators
-03 * | Current Delivery Methods | Types, pros, cons & feasibility
-04 | Competitor Drone Systems | Zipline, Wing, Matternet & more
-05 | Drone Configuration Design | Quadcopter vs Dual-rotor comparison
-06 | Cost & Energy Analysis | Petrol bike vs electric drone
-07 | Proposed Solution | Selected design & key advantages
-
+<ul>
+<li>01 | Problem Statement | Urban last-mile delivery challenges
+<li>02 | Stakeholder Analysis | End users, platforms & regulators
+<li>03 | Current Delivery Methods | Types, pros, cons & feasibility
+<li>04 | Competitor Drone Systems | Zipline, Wing, Matternet & more
+<li>05 | Drone Configuration Design | Quadcopter vs Dual-rotor comparison
+<li>06 | Cost & Energy Analysis | Petrol bike vs electric drone
+<li>07 | Proposed Solution | Selected design & key advantages
+</ul>
 
 <h3>🏆 Key Advantages Over Competitors</h3>
 <ul>
