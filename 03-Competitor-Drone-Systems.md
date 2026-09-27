@@ -2,7 +2,7 @@
  
 **System Overview:** Two-unit system — fixed-wing drone + separate delivery box air-dropped via parachute or tether.
 
-![image](https://www.figma.com/board/S3p44YZhd6D7okHbnEfQHr/Drone-Delivery-Project?node-id=61-601&t=AX4Vwm7pgvEY1BZm-4)
+<img src="https://raw.githubusercontent.com/SuyashD2002/Autonomous-Delivery-Drone-/main/Drone%20Delivery%20Project%20(4).png" width="500" height="500">
 
 **⚠ Cons:**
 - Specialised launch & recovery infrastructure needed
