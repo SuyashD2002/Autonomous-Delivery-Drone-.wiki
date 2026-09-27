@@ -1,11 +1,5 @@
 ### 1. Quadcopter Design (4 Rotors)
-
 <img src="https://raw.githubusercontent.com/SuyashD2002/Autonomous-Delivery-Drone-/main/Quadcopter%20Design%20(4%20Rotors).png" width="800" height="400">
-
-<!-- 3D Model - SolidWorks -->
-<img src="https://raw.githubusercontent.com/SuyashD2002/Autonomous-Delivery-Drone-/main/3D%20Models.png" width="500" height="500">
- 
-**🔧 Concept:** Four motors in X or + configuration. Two spin clockwise (CW), two counter-clockwise (CCW) — enabling yaw, pitch, roll, and lift control through varying rotor speeds.
  
 **Key Specs:**
 - Simple frame, mature technology
