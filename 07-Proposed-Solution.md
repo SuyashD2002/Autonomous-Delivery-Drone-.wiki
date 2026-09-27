@@ -1,0 +1,37 @@
+### ✅ Selected Design: Quadcopter — Electric Drone Platform
+ 
+*📷 [Image Placeholder: Final Drone Design / CAD / Photo]*
+ 
+### 💡 Why This Configuration?
+ 
+**Proven & Mature Technology**
+Widely adopted, rich ecosystem, easy to source parts and support.
+ 
+**4-Motor Redundancy**
+Continues stable flight even with one motor underperforming.
+ 
+**Precise Vertical Control**
+True VTOL — can hover, ascend, descend precisely for delivery accuracy.
+ 
+**Modular Payload Bay**
+Easy to swap delivery compartments for different package sizes.
+ 
+**Open-Source Autopilot**
+Compatible with PX4 / ArduPilot — strong community & proven flight stack.
+ 
+### Technical Specifications
+ 
+| ⚖ Payload | 🔋 Power | 📡 Navigation | 🚀 Range | 📦 Bay | 🌱 Emission |
+|-----------|----------|--------------|---------|--------|------------|
+| 5–10 kg | Electric (LiPo) | GPS + IMU | Urban (~5 km) | Modular | Zero tailpipe |
+ 
+### 🏆 Key Advantages Over Competitors
+ 
+- ◆ No fixed landing pads required *(vs Matternet)*
+- ◆ Works in cluttered urban environments *(vs Amazon Prime Air)*
+- ◆ Lower per-km energy cost than any ground method
+- ◆ Bypasses road traffic entirely — time-independent delivery
+- ◆ Zero tailpipe emissions vs petrol bike/van fleets
+- ◆ Scalable modular design — adapt to different payloads quickly
+---
+ 
