@@ -1,7 +1,9 @@
 ### 1. Zipline
  
 **System Overview:** Two-unit system — fixed-wing drone + separate delivery box air-dropped via parachute or tether.
- 
+
+![image](https://www.figma.com/board/S3p44YZhd6D7okHbnEfQHr/Drone-Delivery-Project?node-id=61-601&t=AX4Vwm7pgvEY1BZm-4)
+
 **⚠ Cons:**
 - Specialised launch & recovery infrastructure needed
 - Two-part system adds deployment complexity
