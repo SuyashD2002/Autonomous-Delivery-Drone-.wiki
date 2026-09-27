@@ -8,7 +8,6 @@
 > Dual-rotor delivery drone designed in SolidWorks featuring:
 > - Ducted fan rotors for safe urban operation
 > - Modular central payload bay
-> - Solar panel integration for extended range
 > - Aerodynamic fuselage design
 > - Gold brushless motors with carbon fibre propellers
 
